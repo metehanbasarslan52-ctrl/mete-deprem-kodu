@@ -1,0 +1,1 @@
+# mete deprem kodu
